@@ -39,7 +39,7 @@ jobs:
         run: npm run badges
       - name: Keep test and Lighthouse reports
         if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: reports
           path: |
